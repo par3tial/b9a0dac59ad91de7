@@ -1,0 +1,12 @@
+Video URL:
+https://par3tial.github.io/player/?list=https://raw.githubusercontent.com/par3tial/b9a0dac59ad91de7/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://par3tial.github.io/player/?list=https://raw.githubusercontent.com/par3tial/b9a0dac59ad91de7/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/gZCqdqw6/Toonworld4all-No-Longer-Allowed-in-Another-World-S01-E02-1080p-x265-10bit-WEB-DL-Multi-Audio-ESub-t.jpg
+
+Subtitles:
+  - eng (English [Full]): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/bd316d68e6101909_eng_0.ass
+  - eng (English [Forced]): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ed892a0b8e16924f_eng_1.ass

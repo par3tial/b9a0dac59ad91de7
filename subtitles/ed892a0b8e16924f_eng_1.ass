@@ -1,0 +1,92 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0035,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00FFFFFF,&H7FFFFFFF,-1,0,0,0,100,110,0,0,3,0,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-8-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: Menu-9-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,9,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Location-boxed,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,3,1,0,8,0030,0030,0030,0
+Style: Location,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:13.57,0:00:15.78,Menu-9-words-white,SIGN,0000,0000,0000,,{\pos(393,227)}There was no\N response.
+Dialogue: 0,0:00:19.62,0:00:21.58,Menu-7-BOX,Scroll,0000,0000,0000,,{\bord0\p1)\pos(181,8)\c&H210F1B&}m 0 0 l 105 0 105 130 0 130
+Dialogue: 0,0:00:19.62,0:00:21.58,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs10\pos(186,11)}Sensei\NProfession: Adventurer\NSex: Male\N\N\N{\fs14}LV           3\NHP          1\NMP          0\N\N{\fs10}Poison\N(Calmotin)
+Dialogue: 0,0:02:18.95,0:02:22.45,Show Title,,0000,0000,0000,,{\fad(200,1)\clip(35,150,96,220)\t(22,2200,\clip(35,150,545,220))}No Longer Allowed               in Another World
+Dialogue: 0,0:02:22.45,0:02:23.75,Show Title,,0000,0000,0000,,[ No Longer Allowed               in Another World ]
+Dialogue: 0,0:02:23.75,0:02:27.00,Show Title,,0000,0000,0000,,[ No Longer Allowed               in {\c&H263CCF&}Another{\c&H000000&} World ]
+Dialogue: 0,0:02:48.77,0:02:50.98,Location-boxed,SIGN,0000,0000,0000,,{\pos(148,63)}Castle Town of Roth
+Dialogue: 0,0:03:06.99,0:03:10.96,Location-boxed,SIGN,0000,0000,0000,,{\pos(153,99)}Castle Roth
+Dialogue: 0,0:03:10.96,0:03:16.92,Location,SIGN,0000,0000,0000,,{\pos(560,263)}Thomas
+Dialogue: 0,0:03:10.96,0:03:16.92,Location,SIGN,0000,0000,0000,,{\pos(142,241)}Princess            Charlotte
+Dialogue: 0,0:03:10.96,0:03:16.92,Location-boxed,SIGN,0000,0000,0000,,{\pos(548,242)\3c&H2A2157&}King of Roth
+Dialogue: 0,0:04:27.07,0:04:29.79,Location,SIGN,0000,0000,0000,,{\pos(501,111)}Warrior                 Gomez
+Dialogue: 0,0:04:29.79,0:04:32.75,Location,SIGN,0000,0000,0000,,{\pos(189,101)}Otto
+Dialogue: 0,0:04:29.79,0:04:32.75,Location-boxed,SIGN,0000,0000,0000,,{\pos(125,77)}Wandering Minstrel
+Dialogue: 0,0:05:13.45,0:05:19.50,Menu-7-words-white,SIGN,0000,0000,0000,,{\fad(250,1)\pos(362,250)}Gomez\N\NOtto
+Dialogue: 0,0:05:19.50,0:05:22.50,Menu-7-BOX,SIGN,0000,0000,0000,,{\bord0\p1)\pos(328,273)}m 0 0 l 80 0 80 30 0 30
+Dialogue: 0,0:05:19.50,0:05:22.50,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(362,250)}Otto
+Dialogue: 1,0:05:19.50,0:05:22.50,Menu-7-words-white,SIGN,0000,0000,0000,,{\fad(150,1)\pos(333.667,274.333)}How should\NI know?
+Dialogue: 0,0:11:15.36,0:11:19.25,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:11:15.87,0:11:19.25,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}Shall I Tell You\NHow It Feels to\NSleep in a Coffin?
+Dialogue: 0,0:11:19.25,0:11:20.08,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}Shall I Tell You\NHow It Feels to\NSleep in a Coffin?
+Dialogue: 0,0:11:19.25,0:11:20.12,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:11:20.08,0:11:20.12,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 287 187 l 331 199 331 214 348 222 362 208 367 196 484 201 416 244 289 246)}Shall I Tell You\NHow It Feels to\NSleep in a Coffin?
+Dialogue: 0,0:11:20.12,0:11:20.16,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:11:20.12,0:11:20.16,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 292 191 l 316 196 321 229 362 239 376 212 367 196 411 198 416 244 289 246)}Shall I Tell You\NHow It Feels to\NSleep in a Coffin?
+Dialogue: 0,0:11:20.17,0:11:20.21,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:11:20.21,0:11:20.29,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:11:20.29,0:11:20.33,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:13:16.15,0:13:17.60,Menu-7-BOX,SIGN,0000,0000,0000,,{\bord0\p1)\pos(434,258)}m 0 0 l 140 0 140 60 0 60
+Dialogue: 0,0:13:16.15,0:13:17.60,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(440,263)}Servant of the\NWrathful Dark Lord\NGomez has appeared!
+Dialogue: 0,0:14:22.21,0:14:23.67,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1)\pos(212,201)\c&H1C100D&}m 0 0 l 85 0 85 52 0 52
+Dialogue: 0,0:14:22.21,0:14:23.67,Menu-8-words-white,SIGN,0000,0000,0000,,{\pos(253,204)}Tama (Temp)\NMartial Artist\NLv. 14
+Dialogue: 0,0:14:29.64,0:14:31.47,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1)\c&H1C100D&\pos(58,123)}m 0 0 l 125 0 125 60 0 60
+Dialogue: 0,0:14:29.64,0:14:31.47,Menu-8-words-white,SIGN,0000,0000,0000,,{\pos(120,131)}Otto\NWandering Minstrel\NLv. 89
+Dialogue: 0,0:14:34.97,0:14:37.18,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1)\pos(359,14)}m 0 0 l 125 0 125 55 0 55
+Dialogue: 0,0:14:34.97,0:14:37.18,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(365,18)}Otto played\N“Song of the \NNameless Warrior”!
+Dialogue: 0,0:14:37.18,0:14:38.48,White-Standard,SIGN,0000,0000,0000,,{\fad(1,50)\pos(321,187)}But nothing happened.
+Dialogue: 0,0:14:38.48,0:14:40.40,Menu-7-words-white,SIGN,0000,0000,0000,,{\fad(300,1)\fs11\pos(455,69)}But nothing happened.
+Dialogue: 0,0:14:40.40,0:14:43.90,Menu-7-words-white,SIGN,0000,0000,0000,,{\fs11\pos(411,124)}Sensei is entranced by the new song.
+Dialogue: 0,0:18:21.66,0:18:23.12,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1)\c&H1C100D&\pos(93,144)}m 0 0 l 70 0 70 55 0 55
+Dialogue: 0,0:18:21.66,0:18:23.12,Menu-8-words-white,SIGN,0000,0000,0000,,{\pos(128,150)}Annette\NPriestess\NLv. 18
+
+ 
